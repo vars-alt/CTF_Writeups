@@ -72,7 +72,6 @@ The challenge was approached using the RSA common modulus attack.
 
 `OWASP{v0rm1r_tw1st3d_rsa_l34ks_th3_s0ul}`
 
-This value should be verified against the original challenge before treating it as a confirmed flag.
 
 ## Further Work
 
