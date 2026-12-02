@@ -64,10 +64,4 @@ However, the final interpretation and flag were not confirmed.
 - Small image files can warrant metadata and steganographic analysis.
 - A plausible interpretation is not necessarily a verified solution.
 
-## Status
 
-This write-up records the clues and investigation performed during the challenge.
-
-**Final flag:** Not yet confirmed.
-
-Further analysis is needed to establish the intended solution.
