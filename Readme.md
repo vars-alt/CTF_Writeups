@@ -16,11 +16,12 @@ This repository documents my approach to understanding challenge requirements, i
 
 | Competition | Challenge | Category | Status |
 |---|---|---|---|
-| ByteMe CTF 26 | Soul Vault | Cryptography | Solution documented; flag pending verification |
-| ByteCTFs | Vormir Archive – Fragment 17 | OSINT / Steganography | Investigation documented; solution incomplete |
+| ByteMe CTF 26 | Soul Vault | Cryptography | Solution documented |
+| ByteCTFs | Vormir Archive – Fragment 17 | OSINT / Steganography | Investigation documented|
+| TFC CTF 2026| Project Americas | Reverse Engineering | Investigation documented |
 
 ## About
 
 These write-ups reflect my learning and participation in CTF challenges. I aim to document not only the final techniques but also the reasoning behind each approach, including unsuccessful attempts and unresolved questions.
 
-**This repository is a work in progress. More challenge write-ups, technical explanations, and solutions will be added as I continue participating in CTFs.**
+**This repository is a work in progress. More challenge write-ups, technical explanations, and solutions will be added as these are just some of my favourite questions in the recent CTFs I participated in.**
