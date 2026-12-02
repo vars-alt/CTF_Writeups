@@ -84,8 +84,4 @@ As a result, the final decryption stage could not be completed.
 - Identifying individual decryption routines is only one part of reverse engineering; their inputs and dependencies must also be reconstructed.
 - Custom virtual machines can make it difficult to reproduce an executable's behavior outside its original environment.
 
-## Result
 
-This was a partial reverse-engineering investigation. The decoy flag was identified, and several routines involved in the recovery process were mapped, but the actual flag was not recovered.
-
-**Final flag:** Not recovered.
